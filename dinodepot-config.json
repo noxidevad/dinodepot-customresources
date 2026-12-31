@@ -199,7 +199,7 @@
       "chanceToProduce": 1,
       "produces": [
         {
-          "intervalSeconds": 2700,
+          "intervalSeconds": 45,
           "itemSelectMode": 0,
           "items": [
             {
