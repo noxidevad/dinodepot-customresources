@@ -48,14 +48,14 @@
       "chanceToProduce": 1,
       "produces": [
         {
-          "intervalSeconds": 60,
+          "intervalSeconds": 30,
           "itemSelectMode": 0,
           "items": [
             {
-              "bpPath": "/Game/PrimalEarth/Dinos/Achatina/PrimalItemResource_SnailPaste.PrimalItemResource_SnailPaste",
+              "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_ChitinPaste.PrimalItemResource_ChitinPaste.PrimalItemResource_ChitinPaste.PrimalItemResource_ChitinPaste",
               "maxQuantityPerCycle": 0,
               "maxQuantityInTerminal": 0,
-              "quantityPerDino": 1,
+              "quantityPerDino": 5,
               "alternateSelectMode": 0,
               "alternateItemsChance": 0,
               "alternateItems": [],
