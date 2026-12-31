@@ -2,7 +2,7 @@
   "version": 2,
   "production": [
     {
-      "dinoType": "/Game/PrimalEarth/Dinos/Achatina/Achatina_Character_BP.Achatina_Character_BP",
+      "dinoType": "/DinoOverhaulX/Dinos/Herbivores/Achatina_Character_BP_DOX.Achatina_Character_BP_DOX",
       "chanceToProduce": 1,
       "produces": [
         {
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "dinoType": "/Game/PrimalEarth/Dinos/Achatina/Achatina_Character_BP_Aberrant.Achatina_Character_BP_Aberrant",
+      "dinoType": "/DinoOverhaulX/Dinos/Aberrant/Achatina_Character_BP_Aberrant_DOX.Achatina_Character_BP_Aberrant_DOX",
       "chanceToProduce": 1,
       "produces": [
         {
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "dinoType": "/Game/PrimalEarth/Dinos/Basilosaurus/Basilosaurus_Character_BP.Basilosaurus_Character_BP",
+      "dinoType": "/DinoOverhaulX/Dinos/Predators/Basilosaurus_Character_BP_DOX.Basilosaurus_Character_BP_DOX",
       "chanceToProduce": 1,
       "produces": [
         {
@@ -110,55 +110,7 @@
       ]
     },
     {
-      "dinoType": "/Game/Genesis/Dinos/BiomeVariants/Ocean_Basilosaurus/Ocean_Basilosaurus_Character_BP.Ocean_Basilosaurus_Character_BP",
-      "chanceToProduce": 1,
-      "produces": [
-        {
-          "intervalSeconds": 240,
-          "itemSelectMode": 0,
-          "items": [
-            {
-              "bpPath": "/Game/PrimalEarth/Dinos/Tusoteuthis/PrimalItemResource_SquidOil.PrimalItemResource_SquidOil",
-              "maxQuantityPerCycle": 0,
-              "maxQuantityInTerminal": 0,
-              "quantityPerDino": 1,
-              "alternateSelectMode": 0,
-              "alternateItemsChance": 0,
-              "alternateItems": [],
-              "comsumesSelectMode": 0,
-              "consumesItemsChance": 0,
-              "consumesItems": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "dinoType": "/Game/PrimalEarth/Dinos/Tusoteuthis/Tusoteuthis_Character_BP.Tusoteuthis_Character_BP",
-      "chanceToProduce": 1,
-      "produces": [
-        {
-          "intervalSeconds": 240,
-          "itemSelectMode": 0,
-          "items": [
-            {
-              "bpPath": "/Game/PrimalEarth/Dinos/Tusoteuthis/PrimalItemResource_SquidOil.PrimalItemResource_SquidOil",
-              "maxQuantityPerCycle": 0,
-              "maxQuantityInTerminal": 0,
-              "quantityPerDino": 1,
-              "alternateSelectMode": 0,
-              "alternateItemsChance": 0,
-              "alternateItems": [],
-              "comsumesSelectMode": 0,
-              "consumesItemsChance": 0,
-              "consumesItems": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "dinoType": "/Game/Genesis/Dinos/GiantTurtle/GiantTurtle_Character_BP.GiantTurtle_Character_BP",
+      "dinoType": "/DinoOverhaulX/Dinos/Aberrant/Turtle_Character_BP_Aberrant_DOX.Turtle_Character_BP_Aberrant_DOX",
       "chanceToProduce": 1,
       "produces": [
         {
@@ -194,31 +146,7 @@
       ]
     },
     {
-      "dinoType": "/Game/Genesis2/Dinos/TekStrider/TekStrider_Character_BP.TekStrider_Character_BP",
-      "chanceToProduce": 1,
-      "produces": [
-        {
-          "intervalSeconds": 240,
-          "itemSelectMode": 0,
-          "items": [
-            {
-              "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_ElementShard.PrimalItemResource_ElementShard",
-              "maxQuantityPerCycle": 0,
-              "maxQuantityInTerminal": 0,
-              "quantityPerDino": 1,
-              "alternateSelectMode": 0,
-              "alternateItemsChance": 0,
-              "alternateItems": [],
-              "comsumesSelectMode": 0,
-              "consumesItemsChance": 0,
-              "consumesItems": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "dinoType": "/Game/PrimalEarth/Dinos/Bee/Bee_Queen_Character_BP.Bee_Queen_Character_BP",
+      "dinoType": "/DinoOverhaulX/Dinos/Predators/Bee_Queen_Character_BP_DOX.Bee_Queen_Character_BP_DOX",
       "chanceToProduce": 1,
       "produces": [
         {
@@ -229,7 +157,7 @@
               "bpPath": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Honey.PrimalItemConsumable_Honey",
               "maxQuantityPerCycle": 0,
               "maxQuantityInTerminal": 0,
-              "quantityPerDino": 1,
+              "quantityPerDino": 3,
               "alternateSelectMode": 0,
               "alternateItemsChance": 0,
               "alternateItems": [],
@@ -242,7 +170,7 @@
       ]
     },
     {
-      "dinoType": "/Game/PrimalEarth/Dinos/DungBeetle/DungBeetle_Character_BP.DungBeetle_Character_BP",
+      "dinoType": "/DinoOverhaulX/Dinos/Herbivores/DungBeetle_Character_BP_DOX.DungBeetle_Character_BP_DOX",
       "chanceToProduce": 1,
       "produces": [
         {
@@ -279,97 +207,6 @@
                   "maxQuantityInTerminal": 0
                 }
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "dinoType": "/Game/PrimalEarth/Dinos/DungBeetle/DungBeetle_Character_BP_Aberrant.DungBeetle_Character_BP_Aberrant",
-      "chanceToProduce": 1,
-      "produces": [
-        {
-          "intervalSeconds": 900,
-          "itemSelectMode": 0,
-          "items": [
-            {
-              "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Oil.PrimalItemResource_Oil",
-              "maxQuantityPerCycle": 0,
-              "maxQuantityInTerminal": 0,
-              "quantityPerDino": 1,
-              "alternateSelectMode": 0,
-              "alternateItemsChance": 0,
-              "alternateItems": [],
-              "comsumesSelectMode": 0,
-              "consumesItemsChance": 0,
-              "consumesItems": []
-            },
-            {
-              "bpPath": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Fertilizer_Compost.PrimalItemConsumable_Fertilizer_Compost",
-              "maxQuantityPerCycle": 0,
-              "maxQuantityInTerminal": 0,
-              "quantityPerDino": 1,
-              "alternateSelectMode": 0,
-              "alternateItemsChance": 0,
-              "alternateItems": [],
-              "comsumesSelectMode": 0,
-              "consumesItemsChance": 1,
-              "consumesItems": [
-                {
-                  "bpPath": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/BaseBPs/PrimalItemConsumablePoop.PrimalItemConsumablePoop",
-                  "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
-                  "maxQuantityInTerminal": 0
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "dinoType": "/Game/PrimalEarth/Dinos/Archaeopteryx/Archa_Character_BP.Archa_Character_BP",
-      "chanceToProduce": 1,
-      "produces": [
-        {
-          "intervalSeconds": 300,
-          "itemSelectMode": 0,
-          "items": [
-            {
-              "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Sap.PrimalItemResource_Sap",
-              "maxQuantityPerCycle": 0,
-              "maxQuantityInTerminal": 0,
-              "quantityPerDino": 1,
-              "alternateSelectMode": 0,
-              "alternateItemsChance": 0,
-              "alternateItems": [],
-              "comsumesSelectMode": 0,
-              "consumesItemsChance": 0,
-              "consumesItems": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "dinoType": "/Game/ASA/Dinos/Archelon/Dinos/Archelon_Character_BP_ASA.Archelon_Character_BP_ASA",
-      "chanceToProduce": 1,
-      "produces": [
-        {
-          "intervalSeconds": 3600,
-          "itemSelectMode": 0,
-          "items": [
-            {
-              "bpPath": "/Game/ASA/Dinos/Archelon/Dinos/Consumables/PrimalItemConsumable_Veggie_TurtleAlgae_ASA.PrimalItemConsumable_Veggie_TurtleAlgae_ASA",
-              "maxQuantityPerCycle": 0,
-              "maxQuantityInTerminal": 0,
-              "quantityPerDino": 1,
-              "alternateSelectMode": 0,
-              "alternateItemsChance": 0,
-              "alternateItems": [],
-              "comsumesSelectMode": 0,
-              "consumesItemsChance": 0,
-              "consumesItems": []
             }
           ]
         }
@@ -401,7 +238,7 @@
       ]
     },
     {
-      "dinoType": "/Game/Aberration/Dinos/LanternPug/LanternPug_Character_BP.LanternPug_Character_BP.LanternPug_Character_BP.LanternPug_Character_BP",
+      "dinoType": "/DinoOverhaulX/Dinos/AB_Dinos/Lamprey_Character_BP_DOX.Lamprey_Character_BP_DOX",
       "chanceToProduce": 1,
       "produces": [
         {
@@ -409,7 +246,7 @@
           "itemSelectMode": 0,
           "items": [
             {
-              "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_RareFlower.PrimalItemResource_RareFlower.PrimalItemResource_RareFlower.PrimalItemResource_RareFlower",
+              "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_RareMushroom.PrimalItemResource_RareMushroom.PrimalItemResource_RareMushroom.PrimalItemResource_RareMushroom",
               "maxQuantityPerCycle": 0,
               "maxQuantityInTerminal": 0,
               "quantityPerDino": 5,
@@ -425,15 +262,15 @@
       ]
     },
     {
-      "dinoType": "/Game/PrimalEarth/Dinos/Dodo/Dodo_Character_BP_Aberrant.Dodo_Character_BP_Aberrant.Dodo_Character_BP_Aberrant.Dodo_Character_BP_Aberrant",
+      "dinoType": "/DinoOverhaulX/Dinos/Aberrant/Dodo_Character_BP_Aberrant_DOX.Dodo_Character_BP_Aberrant_DOX",
       "chanceToProduce": 1,
       "produces": [
         {
-          "intervalSeconds": 1800,
+          "intervalSeconds": 30,
           "itemSelectMode": 0,
           "items": [
             {
-              "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_RareMushroom.PrimalItemResource_RareMushroom.PrimalItemResource_RareMushroom.PrimalItemResource_RareMushroom",
+              "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_RareFlower.PrimalItemResource_RareFlower.PrimalItemResource_RareFlower.PrimalItemResource_RareFlower",
               "maxQuantityPerCycle": 0,
               "maxQuantityInTerminal": 0,
               "quantityPerDino": 5,
