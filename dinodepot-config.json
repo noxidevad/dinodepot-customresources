@@ -219,7 +219,7 @@
       ]
     },
     {
-      "dinoType": "/DinoOverhaulX/Dinos/Aberrant/Cnidaria_Character_BP_Aberrant_DOX.Cnidaria_Character_BP_Aberrant_DOX",
+      "dinoType": "/DinoOverhaulX/Dinos/Aberrant/Megalania_Character_BP_Aberrant_DOX.Megalania_Character_BP_Aberrant_DOX",
       "chanceToProduce": 1,
       "produces": [
         {
@@ -227,10 +227,22 @@
           "itemSelectMode": 0,
           "items": [
             {
+              "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_ApexDrop_Megalania.PrimalItemResource_ApexDrop_Megalania",
+              "maxQuantityPerCycle": 0,
+              "maxQuantityInTerminal": 0,
+              "quantityPerDino": 2,
+              "alternateSelectMode": 0,
+              "alternateItemsChance": 0,
+              "alternateItems": [],
+              "comsumesSelectMode": 0,
+              "consumesItemsChance": 0,
+              "consumesItems": []
+            },
+            {
               "bpPath": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_JellyVenom.PrimalItemConsumable_JellyVenom",
               "maxQuantityPerCycle": 0,
               "maxQuantityInTerminal": 0,
-              "quantityPerDino": 3,
+              "quantityPerDino": 2,
               "alternateSelectMode": 0,
               "alternateItemsChance": 0,
               "alternateItems": [],
@@ -243,7 +255,7 @@
       ]
     },
     {
-      "dinoType": "/DinoOverhaulX/Dinos/Predators/Cnidaria_Character_BP_DOX.Cnidaria_Character_BP_DOX",
+      "dinoType": "/DinoOverhaulX/Dinos/Predators/Megalania_Character_BP_DOX.Megalania_Character_BP_DOX",
       "chanceToProduce": 1,
       "produces": [
         {
@@ -251,10 +263,22 @@
           "itemSelectMode": 0,
           "items": [
             {
+              "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_ApexDrop_Megalania.PrimalItemResource_ApexDrop_Megalania",
+              "maxQuantityPerCycle": 0,
+              "maxQuantityInTerminal": 0,
+              "quantityPerDino": 2,
+              "alternateSelectMode": 0,
+              "alternateItemsChance": 0,
+              "alternateItems": [],
+              "comsumesSelectMode": 0,
+              "consumesItemsChance": 0,
+              "consumesItems": []
+            },
+            {
               "bpPath": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_JellyVenom.PrimalItemConsumable_JellyVenom",
               "maxQuantityPerCycle": 0,
               "maxQuantityInTerminal": 0,
-              "quantityPerDino": 3,
+              "quantityPerDino": 2,
               "alternateSelectMode": 0,
               "alternateItemsChance": 0,
               "alternateItems": [],
